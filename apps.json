@@ -8,8 +8,8 @@
   "description": "A simple, independent chat platform for one shared community. Communicate without administrators, moderators or permission hierarchies.",
   "iconUrl": "https://wicorn29.github.io/WSD/apps/Equ!/icon.png",
   "apkUrl": "https://wicorn29.github.io/WSD/apps/Equ!/equ1.apk",
-  "versionName": "0.1.0",
-  "versionCode": 1,
+  "versionName": "0.3.2",
+  "versionCode": 2,
   "packageName": "net.w29.equity"
 },
 
